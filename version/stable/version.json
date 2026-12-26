@@ -1,0 +1,19 @@
+{
+    "contentVersion": 1,
+    "updatedAt": "2026-12-25 19:38:10",
+    "note": "stable music v1",
+    "minAppVersion": "3.3.0",
+    "latestAppVersion": "3.3.0",
+    "updateUrl": "",
+    "forceUpdate": false,
+    "channels": [
+        {
+            "name": "music",
+            "version": 1,
+            "manifest": "stable/mx.bin",
+            "manifestHash": "9fae2645edfc1251e047281cf85bb4a008f38809729448dee21241040808da92",
+            "fileCount": 264,
+            "totalBytes": 642764670
+        }
+    ]
+}
